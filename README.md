@@ -92,6 +92,16 @@ You can find more about me and my projects on [my website](https://pw.is), [kiva
 
 | Date | Article |
 | ---- | ------- |
+| 2026-11-29 | [Apache Flink im Onlineshop: verteilte Botnetze erkennen, bevor PHP voll ist](https://pw.is/apache-flink-onlineshop/) |
+| 2026-11-29 | [Apache Druid im Onlineshop: Botwellen messen statt raten](https://pw.is/apache-druid-onlineshop/) |
+| 2026-11-29 | [Apache Kafka im Onlineshop: ein Broker, neun Topics und kein Risiko an der Kasse](https://pw.is/apache-kafka-onlineshop/) |
+| 2026-11-29 | [Apache Superset im Onlineshop: Marge, Bestand und Umsatz auf einer Seite](https://pw.is/apache-superset-onlineshop/) |
+| 2026-11-29 | [Coding is dead? Was ich 2027 als Junior in der IT-Sicherheit zuerst lernen würde](https://pw.is/security-grundlagen-junior-2027/) |
+| 2026-11-26 | [Wie ich eine abgesicherte Online-Umfrage ausgehebelt habe](https://pw.is/umfrage-hack/) |
+| 2026-11-25 | [Spyware-Suche mit MVT: iPhone-Backup und Logs automatisch prüfen](https://pw.is/iphone-spyware-mvt/) |
+| 2026-11-23 | [VS-NfD ohne Technik: Menschen, Räume, Papier](https://pw.is/vs-nfd-organisation/) |
+| 2026-11-20 | [Was ein römischer Kaiser über deinen nächsten Sicherheitsvorfall weiß](https://pw.is/cyberresilienz-alte-weisheit/) |
+| 2026-11-19 | [Ein Schlüssel namens „sentinel": worüber ich bei der IBIS 2026 spreche](https://pw.is/ibis-2026-vertrauen/) |
 | 2026-11-19 | [Denial of Service über deine Business-Logik, nicht deine Bandbreite](https://pw.is/dos-business-logik/) |
 | 2026-11-18 | [Apache NiFi im Onlineshop: Feeds, Warenwirtschaft und Einkauf in einem Datenfluss](https://pw.is/apache-nifi-onlineshop/) |
 | 2026-11-18 | [sysdiagnose und Unified Logs: Was das iPhone über sich selbst protokolliert](https://pw.is/iphone-sysdiagnose-logs/) |
