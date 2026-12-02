@@ -88,6 +88,10 @@ You can find more about me and my projects on [my website](https://pw.is), [kiva
   </tr>
 </table>
 
+## Security Advisories
+
+Vulnerabilities I reported to open-source maintainers, with links to each repository and published advisory: [ADVISORIES.md](ADVISORIES.md)
+
 ## Articles on [pw.is](https://pw.is)
 
 | Date | Article |
