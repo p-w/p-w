@@ -92,6 +92,9 @@ You can find more about me and my projects on [my website](https://pw.is), [kiva
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-02 | [iOS-Apps unter der Lupe: Was Apps über dich speichern](https://pw.is/ios-apps-forensik/) |
+| 2026-11-30 | [VS-NfD auf einem Rechner ohne Netz: der einfachste Weg für kleine Unternehmen](https://pw.is/vs-nfd-isolierter-arbeitsplatz/) |
+| 2026-11-30 | [Ein Routine-Update, drei Schwachstellen: wie ich einen URL-Kürzer gemeldet habe](https://pw.is/yourls-schwachstelle-disclosure/) |
 | 2026-11-29 | [Apache Flink im Onlineshop: verteilte Botnetze erkennen, bevor PHP voll ist](https://pw.is/apache-flink-onlineshop/) |
 | 2026-11-29 | [Apache Druid im Onlineshop: Botwellen messen statt raten](https://pw.is/apache-druid-onlineshop/) |
 | 2026-11-29 | [Apache Kafka im Onlineshop: ein Broker, neun Topics und kein Risiko an der Kasse](https://pw.is/apache-kafka-onlineshop/) |
