@@ -6,6 +6,12 @@ This page lists published advisories only. Further reports are still being handl
 
 | Published | Repository | Finding | Severity | CVE | Advisory |
 | --------- | ---------- | ------- | -------- | --- | -------- |
+| 2026-12-10 | [luyadev/luya](https://github.com/luyadev/luya) | Stored XSS via `</script>` breakout in JsonLd JSON-LD output | Medium |  | [GHSA-5x66-rwp8-x22c](https://github.com/luyadev/luya/security/advisories/GHSA-5x66-rwp8-x22c) |
+| 2026-12-10 | [loomio/loomio](https://github.com/loomio/loomio) | Vote choices exposed through version history before poll results are released | Medium |  | [GHSA-q8p3-r9p2-5rg8](https://github.com/loomio/loomio/security/advisories/GHSA-q8p3-r9p2-5rg8) |
+| 2026-12-10 | [transmute-app/transmute](https://github.com/transmute-app/transmute) | Self-service email change lets any user capture another person OIDC login (account pre-hijacking) | Medium |  | [GHSA-hfp7-68m6-3h7w](https://github.com/transmute-app/transmute/security/advisories/GHSA-hfp7-68m6-3h7w) |
+| 2026-12-09 | [stringer-rss/stringer](https://github.com/stringer-rss/stringer) | Cross-user group reference in feed update discloses other users group names | Medium |  | [GHSA-cv66-34qc-xxx9](https://github.com/stringer-rss/stringer/security/advisories/GHSA-cv66-34qc-xxx9) |
+| 2026-12-09 | [aimeos/aimeos](https://github.com/aimeos/aimeos) | Open redirect after login via attacker-controlled Referer header | Medium |  | [GHSA-q497-r32h-fg7f](https://github.com/aimeos/aimeos/security/advisories/GHSA-q497-r32h-fg7f) |
+| 2026-12-09 | [IgnisDa/ryot](https://github.com/IgnisDa/ryot) | Missing collection membership check in collectionRecommendations | Low |  | [GHSA-g8pm-8v3h-rh32](https://github.com/IgnisDa/ryot/security/advisories/GHSA-g8pm-8v3h-rh32) |
 | 2026-12-09 | [VonHoltenCodes/SlowBooks-Pro-2026](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026) | Bookkeeper and accountant roles read employee HR and payroll data through the audit log | Medium |  | [GHSA-4882-vqwf-pmhq](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/security/advisories/GHSA-4882-vqwf-pmhq) |
 | 2026-12-08 | [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) | Administer API Keys users can still mint keys for higher-privileged non-super-admin users (incomplete fix for GHSA-6774-4m4f-qwjf) | Medium |  | [GHSA-wvm8-4f3g-344m](https://github.com/AzuraCast/AzuraCast/security/advisories/GHSA-wvm8-4f3g-344m) |
 | 2026-12-07 | [JobDoesburg/landolfio](https://github.com/JobDoesburg/landolfio) | Unauthenticated django-drf-filepond endpoints allow SSRF and file access | High |  | [GHSA-ccwx-qg7p-257j](https://github.com/JobDoesburg/landolfio/security/advisories/GHSA-ccwx-qg7p-257j) |
@@ -30,6 +36,6 @@ This page lists published advisories only. Further reports are still being handl
 | 2026-11-14 | [web2project/web2project](https://github.com/web2project/web2project) | SQL injection in the Contacts and Departments search lets an authenticated module user read arbitrary tables including user_password | Medium |  | [GHSA-mj5m-6227-52vv](https://github.com/web2project/web2project/security/advisories/GHSA-mj5m-6227-52vv) |
 | 2026-11-13 | [nilsteampassnet/TeamPass](https://github.com/nilsteampassnet/TeamPass) | A read-only folder role does not prevent renaming a shared folder and changing its settings | Medium |  | [GHSA-32hp-p55x-wr8v](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-32hp-p55x-wr8v) |
 
-Last updated: 2026-12-09 · 23 published advisories
+Last updated: 2026-12-10 · 29 published advisories
 
 More on how I handle disclosure: [pw.is](https://pw.is/open-source-disclosure-runde/)

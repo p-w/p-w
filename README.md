@@ -96,6 +96,7 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-10 | [Cookie Stuffing: Wie Affiliate-Provisionen gestohlen werden](https://pw.is/cookie-stuffing/) |
 | 2026-12-07 | [VS-NfD im Firmennetz: Firewall, Verschlüsselung und die Frage nach Microsoft 365](https://pw.is/vs-nfd-im-netzwerk/) |
 | 2026-12-03 | [Honeytokens und verminte Anwendungen](https://pw.is/honeytokens-verminen/) |
 | 2026-12-02 | [iOS-Apps unter der Lupe: Was Apps über dich speichern](https://pw.is/ios-apps-forensik/) |
