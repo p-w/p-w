@@ -39,6 +39,6 @@ This page lists published advisories only. Further reports are still being handl
 | 2026-11-14 | [web2project/web2project](https://github.com/web2project/web2project) | SQL injection in the Contacts and Departments search lets an authenticated module user read arbitrary tables including user_password | Medium |  | [GHSA-mj5m-6227-52vv](https://github.com/web2project/web2project/security/advisories/GHSA-mj5m-6227-52vv) |
 | 2026-11-13 | [nilsteampassnet/TeamPass](https://github.com/nilsteampassnet/TeamPass) | A read-only folder role does not prevent renaming a shared folder and changing its settings | Medium |  | [GHSA-32hp-p55x-wr8v](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-32hp-p55x-wr8v) |
 
-Last updated: 2026-12-11 · 32 published advisories
+Last updated: 2026-12-12 · 32 published advisories
 
 More on how I handle disclosure: [pw.is](https://pw.is/open-source-disclosure-runde/)
