@@ -96,6 +96,8 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-12 | [Eine Anfrage bis zum Compiler: der TryHackMe-Raum NemesIIS](https://pw.is/tryhackme-nemesiis/) |
+| 2026-12-12 | [Was Min und Max verraten: meine CVE in AdminForth](https://pw.is/cve-2026-141321-adminforth/) |
 | 2026-12-11 | [Eine ID, die man sich selbst aussucht: meine CVE in NGINX Gateway Fabric](https://pw.is/cve-2026-129557-nginx-gateway-fabric/) |
 | 2026-12-10 | [Cookie Stuffing: Wie Affiliate-Provisionen gestohlen werden](https://pw.is/cookie-stuffing/) |
 | 2026-12-07 | [VS-NfD im Firmennetz: Firewall, Verschlüsselung und die Frage nach Microsoft 365](https://pw.is/vs-nfd-im-netzwerk/) |
