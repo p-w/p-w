@@ -96,7 +96,10 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-20 | [Ein Allowed genügt: der TryHackMe-Raum Drupal Commerce (CVE-2026-118539)](https://pw.is/drupal-commerce-cve-2026-118539/) |
+| 2026-12-17 | [Warum du fremde JavaScript-Bibliotheken nie ungeprüft laden darfst](https://pw.is/supply-chain-sri/) |
 | 2026-12-16 | [Erkenne ihn am Tempo, nicht an den Spuren: der TryHackMe-Raum ARTEX Agentic Attacks Detection](https://pw.is/artex-detection/) |
+| 2026-12-14 | [VS-NfD in 30 Tagen: der Fahrplan zur Selbstakkreditierung](https://pw.is/vs-nfd-in-30-tagen/) |
 | 2026-12-12 | [Eine Anfrage bis zum Compiler: der TryHackMe-Raum NemesIIS](https://pw.is/tryhackme-nemesiis/) |
 | 2026-12-12 | [Was Min und Max verraten: meine CVE in AdminForth](https://pw.is/cve-2026-141321-adminforth/) |
 | 2026-12-11 | [Eine ID, die man sich selbst aussucht: meine CVE in NGINX Gateway Fabric](https://pw.is/cve-2026-129557-nginx-gateway-fabric/) |
