@@ -96,6 +96,7 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-20 | [Rausgeworfen und trotzdem drin: meine CVE in Apache Camel Karavan](https://pw.is/cve-2026-148715-camel-karavan/) |
 | 2026-12-20 | [Ein Allowed genügt: der TryHackMe-Raum Drupal Commerce (CVE-2026-118539)](https://pw.is/drupal-commerce-cve-2026-118539/) |
 | 2026-12-17 | [Warum du fremde JavaScript-Bibliotheken nie ungeprüft laden darfst](https://pw.is/supply-chain-sri/) |
 | 2026-12-16 | [Erkenne ihn am Tempo, nicht an den Spuren: der TryHackMe-Raum ARTEX Agentic Attacks Detection](https://pw.is/artex-detection/) |
