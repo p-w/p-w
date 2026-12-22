@@ -96,6 +96,14 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-22 | [Vom Dashboard bis auf den CAN-Bus: der TryHackMe-Raum SQ9 Dashing Through the CAN-mas im Detail](https://pw.is/sq9-dashing-through-the-canmas/) |
+| 2026-12-22 | [Folge dem Zugriff, nicht dem Alarm: der TryHackMe-Raum SQ8 The Stream im Detail](https://pw.is/sq8-the-stream/) |
+| 2026-12-22 | [Zwei Pfade auf einen Gipfel: der TryHackMe-Raum SQ7 Peak 404 im Detail](https://pw.is/sq7-peak404/) |
+| 2026-12-22 | [Eine Box in einer Box in einer Box: der TryHackMe-Raum SQ6 The Matryoshka im Detail](https://pw.is/sq6-the-matryoshka/) |
+| 2026-12-22 | [Schnee über Cypher Creek: der TryHackMe-Raum SQ5 Silent Night im Detail](https://pw.is/sq5-silent-night/) |
+| 2026-12-22 | [Ein geerbter Debug-Schalter: der TryHackMe-Raum SQ4 Hand-Me-Down im Detail](https://pw.is/sq4-hand-me-down/) |
+| 2026-12-22 | [Ein Video, ein versteckter ELF und ein Sokoban: der TryHackMe-Raum SQ2 Box Office im Detail](https://pw.is/sq2-box-office/) |
+| 2026-12-22 | [Vom Hundenamen zur Root-Shell: der TryHackMe-Raum SQ3 Doctors Orders im Detail](https://pw.is/sq3-doctors-orders/) |
 | 2026-12-22 | [Der Node, der aus der Sandbox ausbricht: der TryHackMe-Raum n8n CVE-2026-119408](https://pw.is/n8n-cve-2026-119408/) |
 | 2026-12-22 | [Ein gesperrtes Konto, das doch aufgeht: der TryHackMe-Raum OpenSSH CVE-2026-123158](https://pw.is/openssh-cve-2026-123158/) |
 | 2026-12-22 | [Eine Null in Klammern: der TryHackMe-Raum Laravel TokenGuard (CVE-2026-114509)](https://pw.is/laravel-cve-2026-114509/) |
