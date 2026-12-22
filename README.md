@@ -96,6 +96,11 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-22 | [Der Node, der aus der Sandbox ausbricht: der TryHackMe-Raum n8n CVE-2026-119408](https://pw.is/n8n-cve-2026-119408/) |
+| 2026-12-22 | [Ein gesperrtes Konto, das doch aufgeht: der TryHackMe-Raum OpenSSH CVE-2026-123158](https://pw.is/openssh-cve-2026-123158/) |
+| 2026-12-22 | [Eine Null in Klammern: der TryHackMe-Raum Laravel TokenGuard (CVE-2026-114509)](https://pw.is/laravel-cve-2026-114509/) |
+| 2026-12-22 | [Wenn das Fenster überläuft: der TryHackMe-Raum nginx CVE-2026-123007](https://pw.is/nginx-cve-2026-123007/) |
+| 2026-12-21 | [OSINT: Was ein Angreifer über dich weiß, bevor er anklopft](https://pw.is/osint-grundlagen/) |
 | 2026-12-20 | [Rausgeworfen und trotzdem drin: meine CVE in Apache Camel Karavan](https://pw.is/cve-2026-148715-camel-karavan/) |
 | 2026-12-20 | [Ein Allowed genügt: der TryHackMe-Raum Drupal Commerce (CVE-2026-118539)](https://pw.is/drupal-commerce-cve-2026-118539/) |
 | 2026-12-17 | [Warum du fremde JavaScript-Bibliotheken nie ungeprüft laden darfst](https://pw.is/supply-chain-sri/) |
