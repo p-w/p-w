@@ -96,6 +96,11 @@ Vulnerabilities I reported to open-source maintainers, with links to each reposi
 
 | Date | Article |
 | ---- | ------- |
+| 2026-12-24 | [Mt. Ransommit: die Sidequests von unten bis zum Gipfel](https://pw.is/mt-ransommit-sidequests/) |
+| 2026-12-24 | [Wenn der Domänencontroller sich selbst verrät: der TryHackMe-Raum Kerberos Delegation Abuse Detection](https://pw.is/kerberos-delegation-abuse-detection/) |
+| 2026-12-24 | [Vom Stream bis zum Gipfel-Tresor: der TryHackMe-Raum SQ10 The Scaling of Mt. Ransummit im Detail](https://pw.is/sq10-the-scaling-of-mt-ransummit/) |
+| 2026-12-23 | [Ein Host ist einfach, tausend sind das Problem: der TryHackMe-Raum IR Process at Scale](https://pw.is/ir-process-at-scale/) |
+| 2026-12-23 | [Haltung vor Abwehr: der TryHackMe-Raum Defender for Cloud CSPM](https://pw.is/defender-cloud-cspm/) |
 | 2026-12-22 | [Vom Dashboard bis auf den CAN-Bus: der TryHackMe-Raum SQ9 Dashing Through the CAN-mas im Detail](https://pw.is/sq9-dashing-through-the-canmas/) |
 | 2026-12-22 | [Folge dem Zugriff, nicht dem Alarm: der TryHackMe-Raum SQ8 The Stream im Detail](https://pw.is/sq8-the-stream/) |
 | 2026-12-22 | [Zwei Pfade auf einen Gipfel: der TryHackMe-Raum SQ7 Peak 404 im Detail](https://pw.is/sq7-peak404/) |
